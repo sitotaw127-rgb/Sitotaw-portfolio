@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitotaw Workie Amsalu - IT & Cloud Portfolio</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 950px;
+            margin: 30px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: #ffffff;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .photo-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .profile-img {
+            width: 135px;
+            height: 135px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #38bdf8;
+            background-color: #334155;
+        }
+        .upload-btn {
+            background-color: #334155;
+            color: #e2e8f0;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            border: 1px solid #475569;
+        }
+        .upload-btn:hover { background-color: #475569; }
+        .header-info { flex: 1; }
+        .header-info h1 { font-size: 2rem; margin-bottom: 5px; }
+        .header-info .title {
+            color: #38bdf8;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            margin-bottom: 18px;
+        }
+        .contact-links a { color: #7dd3fc; text-decoration: none; }
+        .cv-btn {
+            display: inline-block;
+            background-color: #0284c7;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+        .cv-btn:hover { background-color: #0369a1; }
+        nav {
+            background-color: #1e293b;
+            padding: 12px 40px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #f8fafc;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        nav a:hover { color: #38bdf8; }
+        main { padding: 35px 40px; }
+        section { margin-bottom: 35px; }
+        h2 {
+            color: #0f172a;
+            font-size: 1.35rem;
+            border-bottom: 2px solid #0284c7;
+            padding-bottom: 6px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
+        .item {
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 3px solid #38bdf8;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 5px;
+        }
+        .item-title { font-weight: 700; font-size: 1.05rem; color: #0f172a; }
+        .item-date { font-size: 0.9rem; color: #0284c7; font-weight: 600; }
+        .item-sub { font-weight: 600; color: #475569; margin-bottom: 8px; font-size: 0.95rem; }
+        ul { margin-left: 20px; color: #334155; }
+        ul li { margin-bottom: 5px; }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 15px;
+        }
+        .skill-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .skill-box h3 { font-size: 1rem; color: #0284c7; margin-bottom: 8px; }
+        .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+        .badge {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="photo-box">
+            <img src="profile.jpg" id="profileDisplay" alt="Sitotaw Photo" class="profile-img">
+            <label for="photoInput" class="upload-btn">📷 Change Photo</label>
+            <input type="file" id="photoInput" accept="image/*" style="display: none;">
+        </div>
+
+        <div class="header-info">
+            <h1>Sitotaw Workie Amsalu</h1>
+            <div class="title">IT Support Specialist | Network & Linux Administrator | Cloud Infrastructure</div>
+            <div class="contact-links">
+                <span>Addis Ababa, Ethiopia</span>
+                <span><a href="mailto:sitotaw127@gmail.com">sitotaw127@gmail.com</a></span>
+                <span>+251 964 718 642 / 0953 238 566</span>
+            </div>
+            <!-- ወደ CV የሚወስድ ሊንክ / ቁልፍ -->
+            <a href="Sitotaw_CV.pdf" target="_blank" class="cv-btn">📄 View / Download Full CV (PDF)</a>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#summary">Summary</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+    </nav>
+
+    <main>
+        <section id="summary">
+            <h2>Professional Summary</h2>
+            <p>
+                Detail-oriented Information Technology graduate (CGPA: 3.81/4.00) with intensive hands-on training in Cloud and Networking Infrastructure from Addis Ababa University (EASE-QIYAS Bootcamp). Proven practical experience in managing enterprise IP/CCTV surveillance systems, troubleshooting network connectivity, administering Linux servers, and deploying secure AWS cloud architectures.
+            </p>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Surveillance Operator & IT Support Technician</span>
+                    <span class="item-date">June 2026 – Present</span>
+                </div>
+                <div class="item-sub">Addis Ababa City Bus Service Enterprise (ICT Department) | Addis Ababa</div>
+                <ul>
+                    <li>Continuously monitor and manage multi-camera IP/CCTV security systems to ensure uninterrupted operations.</li>
+                    <li>Troubleshoot and resolve network connectivity issues, offline systems, and hardware faults promptly.</li>
+                    <li>Configure and maintain core network switches and storage servers for reliable data recording.</li>
+                    <li>Extract and audit security footage efficiently for management verification.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Customer Service and Payments Representative</span>
+                    <span class="item-date">August 2025 – June 2026</span>
+                </div>
+                <div class="item-sub">Addis Ababa City Bus Service Enterprise | Addis Ababa</div>
+                <ul>
+                    <li>Collected and processed daily service fees accurately while maintaining strict financial records and service standards.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h3>Cloud & Linux Administration</h3>
+                    <p>AWS (EC2, VPC, ALB, NLB, S3, IAM), Linux Server Admin, Bash Scripting, SSH, File Permissions, Windows Troubleshooting.</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Networking & Security</h3>
+                    <p>Cisco Routing & Switching, IPv4 Subnetting, VLANs, OSPF, ACLs, Network Diagnostics, Cisco Packet Tracer.</p>
+                </div>
+                <div class="skill-box">
+                    <h3>IT & Specialized Systems</h3>
+                    <p>IP/CCTV Security Camera Installation & Diagnostics, Hardware Maintenance, Software Installation.</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Web & Programming</h3>
+                    <p>HTML, CSS, PHP, MySQL, Java, C++, C#, Python Scripting.</p>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>Key Technical Projects</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">AWS Cloud Infrastructure & High Availability Deployment</span>
+                    <span class="item-date">2026</span>
+                </div>
+                <ul>
+                    <li>Designed isolated Virtual Private Clouds (VPC) with public/private subnets, Internet Gateways, and
+                        custom routing tables.</li>
+                    <li>Deployed EC2 instances behind Application & Network Load Balancers (ALB/NLB) and secured storage with
+                        IAM and S3 lifecycle rules.</li>
+                </ul>
+            </div>
+        
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Linux System Administration & Server Hardening</span>
+                    <span class="item-date">2026</span>
+                </div>
+                <ul>
+                    <li>Managed user/group permissions (chmod, chown, ACLs), configured Apache web servers, secured SSH access,
+                        and automated tasks with Bash.</li>
+                </ul>
+            </div>
+        
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Enterprise Network Design & Security (Cisco Packet Tracer)</span>
+                    <span class="item-date">2026</span>
+                </div>
+                <ul>
+                    <li>Simulated a multi-department LAN/WAN topology implementing VLAN segmentation, OSPF dynamic routing, and
+                        Access Control Lists (ACLs).</li>
+                </ul>
+            </div>
+        
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Web-Based Payroll Management System (BSc Graduation Project)</span>
+                    <span class="item-date">2025</span>
+                </div>
+                <ul>
+                    <li>Developed an automated payroll web application using HTML, CSS, PHP, and MySQL.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="education">
+            <h2>Education & Intensive Training</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Cloud and Networking Infrastructure Bootcamp (EASE-QIYAS)</span>
+                    <span class="item-date">May 2026 – October 2026</span>
+                </div>
+                <div class="item-sub">Addis Ababa University (Supported by MoLS, EDI & World Bank)</div>
+                <p>Intensive hands-on training in enterprise networking, Linux administration, and AWS cloud architecture.</p>
+            </div>
+        
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">BSc Degree in Information Technology</span>
+                    <span class="item-date">2021 – 2025</span>
+                </div>
+                <div class="item-sub">Alkan Health Science, Business and Technology College (Bahir Dar Campus)</div>
+                <p><strong>CGPA: 3.81 / 4.00</strong> | National Exit Exam Result: Pass (67%)</p>
+            </div>
+        </section>
+        
+        <section id="certificates">
+            <h2>Certifications & Achievements</h2>
+            <div class="badges">
+                <span class="badge">Cloud & Networking Infrastructure (AAU - Qiyas)</span>
+                <span class="badge">Advanced Digital Skills Hackathon (AAU - Oct 2026)</span>
+                <span class="badge">Linux Essentials (NDG Portal)</span>
+                <span class="badge">AWS Builder Labs: Introduction to AWS Cloud</span>
+                <span class="badge">Introduction to Cybersecurity</span>
+                <span class="badge">Cisco Networking Basics</span>
+            </div>
+        </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 Sitotaw Workie Amsalu. Built with HTML, CSS & JavaScript.</p>
+        </footer>
+        </div>
+        
+        <!-- ፎቶ መምረጫ JavaScript -->
+        <script>
+            const photoInput = document.getElementById('photoInput');
+            const profileDisplay = document.getElementById('profileDisplay');
+
+            photoInput.addEventListener('change', function (event) {
+                const file = event.target.files[0];
+                if (file) {
+                    profileDisplay.src = URL.createObjectURL(file);
+                }
+            });
+        </script>
+        
+        </body>
+        
+        </html>
